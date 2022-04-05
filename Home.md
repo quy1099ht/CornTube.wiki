@@ -12,6 +12,7 @@ Because we see the future of video websites, we decided to choose the topic of d
 - Learning about mongoDB
 
 **1.3 The research’s scope:**
+
 This project will give an overview about JavaScript, MongoDB and API. From that dive into how to build a fully function website using JavaScript. Also it will show how to connect model and control and views, implement an MVC model to a real project
 1.3.1 Application requirements:
 The Website must have all the requirement of a video website such as: login, register. When someone visit the Website, they will see a playlist of video. They can search video, upload a video, like and leave a comment.
