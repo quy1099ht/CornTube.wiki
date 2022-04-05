@@ -1,4 +1,4 @@
-**1.1 Main reason for choosing the topic: **
+**1.1 Main reason for choosing the topic:**
 Currently, websites with entertainment content are growing strongly, especially with the rise and dominance of online video sites. One of the most famous video websites is YouTube – an online video platform with millions of videos and billions of hits every year. 
 Because we see the future of video websites, we decided to choose the topic of developing a video website because in our opinion, developing a website that can interact with users and bring high entertainment is a very important thing for the future.
 
