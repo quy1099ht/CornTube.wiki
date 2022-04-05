@@ -18,7 +18,7 @@ _Server-side JavaScript execution_
 
 JavaScript can be used in queries, aggregation functions, and sent directly to the database to be executed.
 
-**2 JavaScript (JavaScript , n.d.) **
+**2 JavaScript (JavaScript , n.d.)**
 
 JavaScript is the world's most popular programming language.
 JavaScript is the programming language of the Web.
