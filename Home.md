@@ -34,4 +34,9 @@ The Website will have all the function below:
 - Through the guidance of the instructor
 - Researching some website such as YouTube or Netfix
 
+**Student		:**
+1.	Nguyễn Xuân Hà	ID:1811062926	Class: 18DTHQA2
+2.	Trần Đình Qúy	ID:1811061677	Class: 18DTHQA2
+3.	Trần Phát Long	ID:1811063029	Class: 18DTHQA2 
+
 
